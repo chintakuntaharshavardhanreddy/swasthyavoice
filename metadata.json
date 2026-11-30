@@ -1,0 +1,6 @@
+{
+  "name": "SwasthyaVoice",
+  "description": "Multilingual AI healthcare communication platform enabling voice-first patient and doctor consultations across Indian languages with online and face-to-face support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
